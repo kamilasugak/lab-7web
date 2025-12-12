@@ -1,0 +1,368 @@
+/* =================================================================
+   Оригінальні стилі з комп'ютерного практикуму 3
+   ================================================================= */
+
+/* Основні стилі для body */
+body {
+    background-color: #F8F4E3; /* Світло-бежевий фон */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Загальні стилі для блоків */
+.block {
+    width: 100%;
+    max-width: 1200px;
+    margin: 5px auto;
+    border: 1px solid #AA8F32; /* Золотиста рамка */
+    box-sizing: border-box;
+}
+
+/* Блок 1 */
+#block1 {
+    background: linear-gradient(135deg, #0A0A0A, #D4AF37);
+    color: #AA8F32;
+    font-family: 'MS Reference Specialty', sans-serif;
+    font-style: italic;
+    font-weight: lighter;
+    font-size: calc(16px + 1vw); /* адаптивний шрифт */
+    padding: 1em;
+    text-align: left;
+    min-height: 85px;
+    height: auto;
+    overflow-wrap: break-word;
+    box-sizing: border-box;
+    margin-top: 5px;
+}
+
+/* Блок 7 */
+#block7 {
+    background: linear-gradient(135deg, #0A0A0A, #D4AF37);
+    color: #0A0A0A;
+    padding: 1em;
+    text-align: right;
+    min-height: 80px;
+    height: auto;
+    overflow-wrap: break-word;
+    box-sizing: border-box;
+    font-size: calc(16px + 1vw);
+    font-style: italic;
+    font-family: 'MS Reference Specialty', sans-serif;
+    font-weight: lighter;
+    margin-bottom: 5px;
+}
+
+/* Розмітка Middle Row (Flex контейнер) */
+.middle-row {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    max-width: 1200px;
+    min-height: 500px; /* Мінімальна висота для демонстрації */
+    flex-grow: 1; /* Дозволяє займати доступний простір */
+    margin: 5px auto;
+}
+
+/* Ліва колонка (блок 2) */
+.block2 {
+    flex: 1; /* Займає 1 частину */
+    background: linear-gradient(135deg, #F8F4E3, #D4AF37);
+    color: #0A0A0A;
+    border: 1px solid #AA8F32;
+    box-sizing: border-box;
+    padding: 10px;
+    min-width: 150px;
+    height: 100%;
+}
+
+.menu-title {
+    text-align: center;
+    color: darkred;
+    font-weight: bold;
+}
+
+.menu-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+    .menu-list li a {
+        display: block;
+        padding: 5px;
+        margin-bottom: 5px;
+        background-color: #AA8F32;
+        color: black;
+        text-decoration: none;
+        text-align: center;
+        border-radius: 3px;
+        transition: background-color 0.3s;
+    }
+
+        .menu-list li a:hover {
+            background-color: #D4AF37;
+        }
+
+/* Права колонка (блок 4 і блок 6) */
+.right-column {
+    flex: 1; /* Займає 1 частину */
+    display: flex;
+    flex-direction: column;
+    min-width: 150px;
+    height: 100%;
+}
+
+/* Блок 4 */
+.block4 {
+    background-color: #FAFAD2;
+    color: black;
+    text-align: center;
+    border: 1px solid #AA8F32;
+    box-sizing: border-box;
+    padding: 10px;
+    flex-grow: 1;
+}
+
+.block4-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.block4-text {
+    font-style: italic;
+    font-weight: bold;
+    color: #8B4513; /* Коричневий */
+    margin-bottom: 10px;
+}
+
+/* Блок 6 */
+.block6 {
+    background-color: #FAFAD2;
+    color: black;
+    text-align: center;
+    border: 1px solid #AA8F32;
+    box-sizing: border-box;
+    padding: 10px;
+    flex-grow: 1;
+}
+
+.intro-text {
+    font-weight: bold;
+    color: darkred;
+    margin-bottom: 10px;
+}
+
+/* Список всередині блоку 6 */
+.block6 .care-list {
+    color: darkred;
+    font-size: 12px;
+    font-style: italic;
+    margin-left: 0px;
+    margin-bottom: 5px;
+    line-height: 1.4;
+    text-align: left; /* Виправлено для кращої читабельності */
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+/* Середній стовпець: блок 3 і блок 5 */
+.left-column {
+    flex: 2.5; /* Займає 2.5 частини */
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    flex-shrink: 1;
+    min-width: 0;
+    margin: 0 5px;
+}
+
+/* Блок 3 */
+.block3 {
+    background-color: black;
+    color: #FAFAD2;
+    min-height: 110px;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+    height: auto;
+    word-break: break-word;
+    padding: 10px;
+    border: 1px solid #AA8F32;
+    flex-shrink: 0; /* Не дозволяє стискатися */
+}
+
+/* Блок 5 */
+.block5 {
+    background: linear-gradient(135deg, #F8F4E3, #D4AF37);
+    color: black;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box;
+    overflow: hidden; /* Важливо для позиціонування work */
+    position: relative; /* Важливо для позиціонування work */
+    height: 100%; /* Заповнює доступний простір left-column */
+    min-height: 330px;
+    border: 1px solid #AA8F32;
+    margin-top: 5px;
+}
+
+    /* Блоки з текстом */
+    .block2 p, .block3 p, .block4 p, .block5 p, .block6 p {
+        white-space: normal;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+
+    .block5 p, .block6 p {
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        line-height: 1.5;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        white-space: normal;
+        text-align: justify; /* Вирівняно по ширині */
+    }
+
+
+/* =================================================================
+   Стилі для Варіанту 8 (work, anim, controls, square) - ДОДАНІ
+   ================================================================= */
+
+/* Робоче поле 'work' (поверх блоку 5) */
+#work {
+    display: none; /* Спочатку приховане, показується JS */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9); /* Темний фон для work */
+    z-index: 100;
+    box-sizing: border-box;
+    padding: 5px; /* Внутрішні відступи для всієї області work */
+}
+
+/* Область керування 'controls' */
+#controls {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5px;
+    color: white;
+    box-sizing: border-box;
+    background-color: #333;
+}
+
+#messages {
+    width: 70%;
+    text-align: right; /* Повідомлення справа у controls (Вимога h) */
+    height: 100%;
+    overflow-y: auto;
+    font-size: 10px;
+    padding: 5px;
+    word-wrap: break-word;
+    box-sizing: border-box;
+    text-align: left; /* Краще для читання повідомлень */
+}
+
+#buttons {
+    width: 30%;
+    text-align: right; /* Кнопки справа */
+}
+
+    #buttons button {
+        margin-left: 5px;
+        padding: 5px 10px;
+        cursor: pointer;
+    }
+
+/* Область анімації 'anim' */
+/* Область анімації 'anim' */
+#anim {
+    position: absolute;
+    top: 55px; /* 50px (controls) + 5px (відступ) */
+    left: 5px;
+    right: 5px;
+    bottom: 5px; /* Притиснута до нижнього краю 'work' (Вимога b) */
+    box-sizing: border-box;
+    border: 5px solid green; /* Зовнішня зелена рамка 5рх (Вимога b) */
+    overflow: hidden;
+    /* Імітація 4 квадрантів (Вимога e) */
+    background: url('texture1.png') repeat top left / 50% 50%, 
+        url('texture2.png') repeat top right / 50% 50%, 
+        url('texture3.png') repeat bottom left / 50% 50%, 
+        url('texture4.png') repeat bottom right / 50% 50%;
+    background-color: #000; /* Фон, якщо текстури не завантажаться */
+}
+
+/* Анімований квадрат (Вимога f) */
+#square {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: blue; /* Синій колір */
+    z-index: 10;
+}
+
+/* Стилі для відображення логів у block3 */
+#results-table-container {
+    margin-top: 15px;
+    text-align: left;
+    color: #FAFAD2;
+    font-size: 12px;
+}
+
+    #results-table-container h3 {
+        text-align: center;
+        color: #D4AF37;
+        margin-top: 0;
+    }
+
+    #results-table-container table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    #results-table-container th, #results-table-container td {
+        border: 1px solid #AA8F32;
+        padding: 5px;
+        vertical-align: top;
+        text-align: left;
+    }
+
+
+/* Медіазапити для адаптивності */
+@media (max-width: 768px) {
+    .middle-row {
+        flex-direction: column;
+    }
+
+    .block2, .left-column, .right-column {
+        min-width: 100%;
+        margin: 5px 0;
+    }
+
+    .block2 {
+        /* Прибираємо жорстку ширину */
+    }
+
+    .left-column {
+        order: 1; /* Робимо блок 3 і 5 першими у стовпці */
+        margin-top: 0;
+    }
+
+    .right-column {
+        order: 2; /* Робимо блок 4 і 6 другими */
+        flex-direction: column;
+    }
+}
